@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="204" viewBox="0 0 412 204" role="img" aria-label="Gildas, AI systems engineer. Code. Perceive. Adapt.">
+  <defs><radialGradient id="bg" cx="0.85" cy="0.5" r="0.95"><stop offset="0" stop-color="#0a3657"/><stop offset="0.55" stop-color="#022039"/><stop offset="1" stop-color="#000c1f"/></radialGradient><clipPath id="round"><rect width="404" height="200" rx="12"/></clipPath></defs>
+  <g clip-path="url(#round)"><rect width="404" height="200" fill="url(#bg)"/></g>
+  <rect x="0.5" y="0.5" width="403" height="199" rx="12" fill="none" stroke="#174469"/>
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="30" y="78" font-size="56" font-weight="600" fill="#eaf6ff" letter-spacing="0.5">Gildas</text>
+    <text x="32" y="116" font-size="23" fill="#7dd3fc">AI systems engineer</text>
+    <rect x="32" y="133" width="48" height="2.5" rx="1.2" fill="#38bdf8" fill-opacity="0.85"/>
+    <text x="32" y="164" font-size="15" fill="#a8daf5" letter-spacing="3.5">CODE. PERCEIVE. ADAPT.</text>
+  </g>
+</svg>
