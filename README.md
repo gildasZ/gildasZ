@@ -32,7 +32,7 @@ Based in Taiwan, I take AI from the model to production: LLM agents and retrieva
 ### Background
 
 <p>
-  <a name="background-degree"><img src="https://raw.githubusercontent.com/gildasZ/gildasZ/main/assets/background-degree.svg" alt="MSc in Electrical Engineering and Computer Science, National Yang Ming Chiao Tung University (NYCU)"></a>
+  <a name="background-degree"><img src="https://raw.githubusercontent.com/gildasZ/gildasZ/main/assets/background-degree.svg" alt="Master of Science in Electrical Engineering and Computer Science, National Yang Ming Chiao Tung University (NYCU)"></a>
   <a name="background-founder"><img src="https://raw.githubusercontent.com/gildasZ/gildasZ/main/assets/background-founder.svg" alt="Founder of CaveMindLabs, an independent applied AI studio"></a>
 </p>
 
